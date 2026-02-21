@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    text-align: center;
+    align-items: center;
+    height: 100vh;
+    background-color: blueviolet;
+}
+.form{
+    background-color:rgba(94, 81, 192, 0.6);
+    height: 500px;
+    width: 450px;
+     box-shadow: 0 0 10px rgb(56, 55, 55);
+     border-radius: 30px;
+}
+
+.form .username{
+    margin-top: 25px;
+    padding: 10px;
+}
+.form #username{
+    width: 75%;
+    height: 35px;
+    border-radius: 30px;
+   padding: 5px 30px;
+   margin: 15px;
+   font-size: larger;
+   color: rgb(44, 39, 39);
+   padding-left: 35px;
+   text-transform: uppercase;
+   text-align: center;
+}    
+.form #username::placeholder{
+    text-align: center;
+    font-size: large;
+    color: rgb(146, 138, 138);
+    word-spacing: 5px;
+    text-transform: capitalize;
+}   
+
+.form #password{
+    width: 75%;
+    height: 35px;
+    border-radius: 30px;
+    padding:5px  30px;
+    margin: 15px;
+    font-size: x-large;
+}    
+.form #password::placeholder{
+    text-align: center;
+    font-size: large;
+    color: rgb(146, 138, 138);
+    word-spacing: 5px;
+}   
+.form h1{
+    margin: 10px;
+    color: rgb(8, 8, 129);
+}
+.form .account{
+    text-align: left;
+    padding-left: 40px;
+    font-size: large;
+    padding-top: 20px;
+    padding-bottom: 30px; 
+    color: rgb(9, 1, 1);
+}
+.form .submit button{
+    width: 300px;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: blue;
+    margin: 30px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    color: #f1f1f1;
+    font-size: large;
+    border-bottom: none;
+    border: #f1f1f1;
+}
+.form .submit button:hover{
+    background-color: green;
+cursor: pointer;
+}
